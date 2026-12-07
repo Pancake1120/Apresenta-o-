@@ -1,0 +1,19 @@
+:root {
+  --roxo: #4B1D8F;
+  --roxo-escuro: #2E0F66;
+  --roxo-medio: #7A3FD1;
+  --lilas: #E9DDFF;
+  --neon: #7CFF4F;
+  --amarelo: #FFF3B8;
+  --azul: #E3F0FF;
+  --azul-texto: #0B3A75;
+  --fundo: #FBF9FF;
+  --branco: #FFFFFF;
+  --texto: #1F1535;
+  --foco: #FF8A00;
+  --f-titulo: 'Lexend', system-ui, sans-serif;
+  --f-texto: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --raio: 20px;
+  --sombra: 0 6px 18px rgba(46, 15, 102, .12);
+  --escala: 1;
+}
